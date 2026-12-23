@@ -37,7 +37,7 @@ struct SettingsView: View {
     @State private var clearConfirmationText = ""
 
     // Mude aqui a cada nova versão compilada
-    private let appVersion = "V16 (Importar CSV)"
+    private let appVersion = "V18 (Prensagem Nacional)"
 
     var body: some View {
         NavigationStack {
